@@ -3,21 +3,21 @@
   "client": "banyan",
   "channel": "banyan",
   "track": "stable",
-  "version": "1.1.4",
-  "tag": "banyan-v1.1.4",
-  "publishedAt": "2026-12-10T19:51:46Z",
+  "version": "1.1.5",
+  "tag": "banyan-v1.1.5",
+  "publishedAt": "2026-12-10T19:59:26Z",
   "minFrom": "1.1.0",
   "mandatory": false,
   "artifact": {
-    "url": "https://github.com/eFavela-llpGroup/sunbridge-releases/releases/download/banyan-v1.1.4/sunbridge-banyan-1.1.4.zip",
-    "sha256": "7f8155e8d0999ae7b6264c319c5e2645b617a398fc2c1dde3f3b02cef8798e0b",
-    "size": 96178916
+    "url": "https://github.com/eFavela-llpGroup/sunbridge-releases/releases/download/banyan-v1.1.5/sunbridge-banyan-1.1.5.zip",
+    "sha256": "5eade2e1741689d825f67536cea056aaf5f4f5bcb2031003346c9ab4bb4e554d",
+    "size": 96178908
   },
   "build": {
     "api": "16f9edb",
     "web": "c8006c4",
     "node": "22.23.5"
   },
-  "notesUrl": "https://github.com/eFavela-llpGroup/sunbridge-releases/blob/main/notes/banyan/1.1.4.md",
+  "notesUrl": "https://github.com/eFavela-llpGroup/sunbridge-releases/blob/main/notes/banyan/1.1.5.md",
   "keyId": "sb-upd-2026-01"
 }
